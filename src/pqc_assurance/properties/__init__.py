@@ -1,0 +1,1 @@
+"""Hybrid construction property checkers."""
